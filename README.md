@@ -7,13 +7,31 @@ No build step, no framework, no third-party requests. Fonts are self-hosted.
 
 | Path | Purpose |
 | --- | --- |
-| `index.html` | The whole site (single page) |
+| `index.html` | The whole site, English |
+| `es/index.html` | The whole site, Spanish (generated) |
+| `tools/build_es.py` | Builds the Spanish page and holds the translations |
 | `assets/css/site.css` | Styles. Palette and type tokens are at the top of the file |
 | `assets/js/site.js` | Mobile menu and the MK Files feed renderer |
 | `assets/fonts/` | Cormorant Garamond and Inter (SIL Open Font License) |
 | `data/mk-files.json` | MK Files feed and social channel links |
 | `CNAME` | Custom domain for GitHub Pages |
 | `.github/workflows/pages.yml` | Deploys to GitHub Pages on every push to `main` |
+
+## Languages
+
+English is `index.html`. Spanish is `es/index.html`, served at `/es/`.
+
+The Spanish page is generated, not hand-edited. After any change to `index.html`:
+
+```
+python3 tools/build_es.py
+```
+
+The translations live in `tools/build_es.py`. The script stops with a list of
+problems if English text was changed or added without a matching translation,
+so the two pages cannot drift apart unnoticed. To add another language, copy
+the script, change the output folder and the translations, and add a link in
+the header and a `hreflang` line in the head.
 
 ## The MK Files feed
 

@@ -4,6 +4,26 @@
 (function () {
   "use strict";
 
+  // Language and base path. The Spanish page lives in /es/ and sets data-base="../".
+  var root = document.documentElement;
+  var ES = (root.lang || "").toLowerCase().indexOf("es") === 0;
+  var BASE = root.getAttribute("data-base") || "";
+  var T = ES ? {
+    file: "Expediente", locale: "es-US",
+    required: "Se requieren el nombre, un correo electrónico válido y un mensaje.",
+    sending: "Enviando…",
+    ok: "Recibido. Le responderemos directamente.",
+    fail: function (to) { return "No se pudo enviar. Llame al 732.936.6277 o escriba a " + to + "."; },
+    mail: "Su programa de correo debería abrirse con este mensaje ya escrito. Presione enviar allí para entregarlo."
+  } : {
+    file: "File", locale: "en-US",
+    required: "Name, a valid email, and a message are required.",
+    sending: "Sending…",
+    ok: "Received. You will hear from us directly.",
+    fail: function (to) { return "That did not go through. Call 732.936.6277 or email " + to + "."; },
+    mail: "Your email program should open with this message filled in. Press send there to deliver it."
+  };
+
   // 1. Mobile menu
   var btn = document.querySelector(".menu");
   var nav = document.getElementById("nav");
@@ -36,13 +56,13 @@
   function fmtDate(iso) {
     var d = new Date(iso + "T12:00:00");
     if (isNaN(d)) return "";
-    return d.toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric" });
+    return d.toLocaleDateString(T.locale, { year: "numeric", month: "long", day: "numeric" });
   }
 
   var list = document.getElementById("mk-list");
   var chans = document.querySelectorAll("[data-channels]");
 
-  fetch("data/mk-files.json", { cache: "no-cache" })
+  fetch(BASE + "data/mk-files.json", { cache: "no-cache" })
     .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
     .then(function (data) {
       // Social channels: rendered everywhere a [data-channels] container exists
@@ -74,7 +94,7 @@
         var href = safeUrl(f.url);
         var row = el(href ? "a" : "div", href ? null : "row");
         if (href) { row.href = href; row.rel = "noopener"; }
-        row.appendChild(el("span", "no", f.number ? "File " + f.number : "File"));
+        row.appendChild(el("span", "no", f.number ? T.file + " " + f.number : T.file));
         var t = el("span", "t", f.title);
         var sub = [fmtDate(f.date || ""), f.summary || ""].filter(Boolean).join(" · ");
         if (sub) t.appendChild(el("span", "d", sub));
@@ -101,7 +121,7 @@
       f[n].classList.toggle("bad", bad);
       if (bad) ok = false;
     });
-    if (!ok) { say("Name, a valid email, and a message are required.", "err"); return; }
+    if (!ok) { say(T.required, "err"); return; }
     if (f.website.value) return; // spam trap
 
     var data = {
@@ -116,16 +136,16 @@
     data.subject = "Website inquiry: " + data.topic + " (" + data.name + ")";
     data.body = [
       ["Name", data.name], ["Company", data.company], ["Email", data.email], ["Phone", data.phone],
-      ["About", data.topic], ["Referred by", data.referred_by]
+      ["About", data.topic], ["Referred by", data.referred_by], ["Page language", ES ? "Spanish" : "English"]
     ].map(function (r) { return "<b>" + r[0] + ":</b> " + esc(r[1] || "-"); }).join("<br>") +
       "<br><br>" + esc(data.message).replace(/\n/g, "<br>") +
       "<br><br><i>Sent from the contact form at www.smartcentsconsulting.com</i>";
 
     if (endpoint) {
-      say("Sending…");
+      say(T.sending);
       fetch(endpoint, { method: "POST", headers: { "Content-Type": "application/json", "Accept": "application/json" }, body: JSON.stringify(data) })
-        .then(function (r) { if (!r.ok) throw new Error(r.status); form.reset(); say("Received. You will hear from us directly.", "ok"); })
-        .catch(function () { say("That did not go through. Call 732.936.6277 or email " + form.getAttribute("data-to") + ".", "err"); });
+        .then(function (r) { if (!r.ok) throw new Error(r.status); form.reset(); say(T.ok, "ok"); })
+        .catch(function () { say(T.fail(form.getAttribute("data-to")), "err"); });
       return;
     }
 
@@ -135,6 +155,6 @@
     ].join("\n");
     window.location.href = "mailto:" + form.getAttribute("data-to") +
       "?subject=" + encodeURIComponent("New inquiry: " + data.topic) + "&body=" + encodeURIComponent(body);
-    say("Your email program should open with this message filled in. Press send there to deliver it.", "ok");
+    say(T.mail, "ok");
   });
 })();
