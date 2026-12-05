@@ -111,6 +111,16 @@
     };
     var endpoint = form.getAttribute("data-endpoint");
 
+    // Fields the mailbox workflow reads: subject, body (HTML), email (reply-to)
+    function esc(s) { return String(s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
+    data.subject = "Website inquiry: " + data.topic + " (" + data.name + ")";
+    data.body = [
+      ["Name", data.name], ["Company", data.company], ["Email", data.email], ["Phone", data.phone],
+      ["About", data.topic], ["Referred by", data.referred_by]
+    ].map(function (r) { return "<b>" + r[0] + ":</b> " + esc(r[1] || "-"); }).join("<br>") +
+      "<br><br>" + esc(data.message).replace(/\n/g, "<br>") +
+      "<br><br><i>Sent from the contact form at www.smartcentsconsulting.com</i>";
+
     if (endpoint) {
       say("Sending…");
       fetch(endpoint, { method: "POST", headers: { "Content-Type": "application/json", "Accept": "application/json" }, body: JSON.stringify(data) })
