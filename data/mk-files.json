@@ -1,0 +1,11 @@
+{
+  "show": 5,
+  "channels": [
+    { "name": "LinkedIn", "url": "https://www.linkedin.com/in/mpscs/" },
+    { "name": "X", "url": "https://x.com/smartcentsNJ" },
+    { "name": "TikTok", "url": "https://www.tiktok.com/@msmkfiles" },
+    { "name": "Facebook", "url": "https://www.facebook.com/profile.php?id=61596798114366" },
+    { "name": "Instagram", "url": "https://www.instagram.com/msmkfiles/" }
+  ],
+  "files": []
+}
