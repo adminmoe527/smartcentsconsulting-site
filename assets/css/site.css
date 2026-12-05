@@ -234,6 +234,15 @@ section{padding:104px 0}
 .form-note{font-size:13px;color:var(--mid);margin:0;flex:1;min-width:220px}
 .form-note.ok{color:var(--ink);font-weight:500}
 .form-note.err{color:var(--red-deep);font-weight:500}
+.reach{border-top:1px solid var(--ink);padding-top:32px}
+.reach h3{font-size:clamp(30px,3.4vw,42px);margin-bottom:16px}
+.reach > p{max-width:32em}
+.reach .btn{margin:14px 0 36px}
+.reach-list{list-style:none;margin:0 0 24px;padding:0;border-top:1px solid var(--line)}
+.reach-list li{display:grid;grid-template-columns:190px 1fr;gap:20px;padding:15px 0;border-bottom:1px solid var(--line);font-size:16px}
+.reach-list b{font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--red);padding-top:4px}
+.reach-list a{text-decoration:none;border-bottom:1px solid var(--line)}
+.reach-list a:hover{border-color:var(--red)}
 .side{display:grid;gap:28px}
 .refer{border-left:2px solid var(--red);padding:4px 0 4px 24px}
 .refer .eyebrow{margin-bottom:10px}
@@ -298,5 +307,6 @@ footer .legal p{max-width:72em}
   .top .wrap{gap:12px}
   .files a,.files .row{grid-template-columns:1fr;gap:4px}
   .card{padding:26px 22px}
-  .form .row2,.facts-strip{grid-template-columns:1fr}
+  .form .row2,.facts-strip,.reach-list li{grid-template-columns:1fr}
+  .reach-list li{gap:2px}
 }
