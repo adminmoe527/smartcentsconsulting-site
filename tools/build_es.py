@@ -222,6 +222,8 @@ TEXT = {
     'Principal, Smart Cents Solutions': 'Directora, Smart Cents Solutions',
     'Twenty-five years as a business operator, I know better than most what it takes to run a business in a world that’s overregulated, misinformed, and changing faster than anyone can keep up. It’s a nightmare. I’ve lived it.':
         'Con veinticinco años como operadora de negocios, sé mejor que la mayoría lo que cuesta dirigir una empresa en un mundo sobrerregulado, mal informado y que cambia más rápido de lo que nadie puede seguir. Es una pesadilla. Yo la he vivido.',
+    'I’m old school. I look you in the eye, shake your hand, and my word is my bond. Relationships mean something, and honesty isn’t optional, for me or for anyone I work with.':
+        'Soy de la vieja escuela. Miro a los ojos, doy la mano y mi palabra vale. Las relaciones significan algo, y la honestidad no es opcional, ni para mí ni para nadie con quien trabajo.',
     'Twenty-plus years of walking into broken systems, finding what is actually wrong, and rebuilding them so they hold.':
         'Más de veinte años de entrar a sistemas que no funcionan, encontrar lo que realmente falla y reconstruirlos para que se sostengan.',
     'I started in enterprise technology as a Tier III technical analyst at AT&amp;T. In 2003 I founded Just In Time Resources, my first step into construction. In 2004 I joined a drywall contractor, where I spent nine years running finance, human resources, and IT while it grew from $6 million to $32 million in revenue. I founded Smart Cents Solutions in 2013.':
@@ -306,8 +308,8 @@ TEXT = {
     'Because the work is done by the principal, not delegated, and because not every engagement is one we will take. We look for alignment on ethics before alignment on scope. We do not accept engagements designed to exploit the law or the people working under it. That line is non-negotiable.':
         'Porque el trabajo lo hace la directora, sin delegarlo, y porque no aceptamos cualquier contratación. Buscamos coincidir en ética antes que en alcance. No aceptamos contrataciones diseñadas para aprovecharse de la ley o de las personas que trabajan bajo ella. Ese límite no es negociable.',
     'Defensible, not perfect.': 'Defendible, no perfecto.',
-    'That’s the standard. We understand business, and things happen. If you’re looking to hide, lie, or game the system, we’re not interested. If you’re looking to be better and fly straighter, you’re in the right place.':
-        'Ese es el estándar. Entendemos los negocios, y las cosas pasan. Si lo que busca es ocultar, mentir o burlar el sistema, no nos interesa. Si lo que busca es ser mejor y andar más derecho, está en el lugar correcto.',
+    'That’s the standard. We understand business, and things happen. If you’re looking to hide, lie, or game the system, keep looking. If you’re looking to be better and fly straighter, you’re in the right place.':
+        'Ese es el estándar. Entendemos los negocios, y las cosas pasan. Si lo que busca es ocultar, mentir o burlar el sistema, siga buscando. Si lo que busca es ser mejor y andar más derecho, está en el lugar correcto.',
     'Is this legal advice?': '¿Es esto asesoría legal?',
     'No. Smart Cents Solutions is not a law firm and does not give legal advice or represent anyone before a court. We handle records, systems, and operations, and we work alongside your attorney. Where privilege matters, we are engaged through counsel.':
         'No. Smart Cents Solutions no es un bufete de abogados y no da asesoría legal ni representa a nadie ante un tribunal. Nos encargamos de registros, sistemas y operaciones, y trabajamos junto a su abogado. Cuando el privilegio abogado-cliente importa, nos contrata el abogado.',
