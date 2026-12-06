@@ -289,12 +289,12 @@ TEXT = {
     'Ms. MK is Maureen K. Poole, the woman behind the files.': 'Ms. MK es Maureen K. Poole, la mujer detrás de los expedientes.',
     'Ms. MK opens one file at a time: a rule, an enforcement practice, or an employer right that most owners were never told about. Short, plain, and public.':
         'Ms. MK abre un expediente a la vez: una regla, una práctica de fiscalización o un derecho del empleador que a la mayoría de los dueños nunca les explicaron. Breve, claro y público.',
-    'Follow the files': 'Siga los expedientes',
+    'Read the files': 'Lea los expedientes',
     'The MK Files are education and information only. They are not legal advice, and reading them does not create a client relationship.':
         'The MK Files son solo educación e información. No constituyen asesoría legal, y leerlos no crea una relación con el cliente.',
     'Files': 'Expedientes',
-    'New files post to the channels listed here.': 'Los nuevos expedientes se publican en los canales que aparecen aquí.',
-    'Follow along to see each one as it opens.': 'Sígalos para ver cada uno cuando se abre.',
+    'Every file is posted on the channels listed here.': 'Todos los expedientes están publicados en los canales que aparecen aquí.',
+    'Open any one to read them all, from the first file to the newest.': 'Abra cualquiera para leerlos todos, desde el primero hasta el más reciente.',
     # faq
     'Questions': 'Preguntas',
     'What is a fixer?': '¿Qué es una fixer?',
