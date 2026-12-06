@@ -43,7 +43,7 @@ ATTRS = [
 # ---------------------------------------------------------------- blocks (contain inline tags)
 BLOCKS = [
     ('Don’t call a consultant. Call a <em>fixer.</em>', 'No llame a un consultor. Llame a una <em>fixer.</em>'),
-    ('Nobody calls us on a <em>good</em> day.', 'Nadie nos llama en un <em>buen</em> día.'),
+    ('If you’re here, you already know something needs <em>fixing.</em>', 'Si está aquí, ya sabe que hay algo que <em>arreglar.</em>'),
     ('Three things owners call us in to <em>fix.</em>', 'Tres cosas que los dueños nos llaman a <em>resolver.</em>'),
     ('You need a <em>fixer.</em> This is what one does.', 'Usted necesita una <em>fixer.</em> Esto es lo que hace.'),
     ('<h3><em>Diagnose</em></h3>', '<h3><em>Diagnosticar</em></h3>'),
@@ -117,9 +117,9 @@ TEXT = {
     'Engagements': 'Contrataciones',
     'A limited number at any one time': 'Un número limitado a la vez',
     # when
-    'When the phone rings': 'Cuando suena el teléfono',
-    'Most owners find us through their attorney, their broker, or another owner who has been through it. The call usually starts with one of these.':
-        'La mayoría de los dueños llega a nosotros por su abogado, su corredor de seguros u otro dueño que ya pasó por esto. La llamada suele empezar con una de estas situaciones.',
+    'Let’s be honest': 'Seamos honestos',
+    'Most owners find us through their attorney, their broker, or another owner who has been through it. It usually starts with one of these.':
+        'La mayoría de los dueños llega a nosotros por su abogado, su corredor de seguros u otro dueño que ya pasó por esto. Suele empezar con una de estas situaciones.',
     'A Department of Labor notice, a subpoena, or an investigator at the door.':
         'Una notificación del Departamento de Trabajo, una citación o un investigador en la puerta.',
     'A classification, wage-and-hour, or prevailing wage question nobody inside can size.':
