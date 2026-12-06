@@ -58,7 +58,7 @@ BLOCKS = [
     ('What gets <em>built</em>', 'Qué se <em>construye</em>'),
     ('How it is <em>governed</em>', 'Cómo se <em>gobierna</em>'),
     ('What it is <em>built with</em>', 'Con qué se <em>construye</em>'),
-    ('Open book. No hiding. <em>Same ending.</em>', 'Libro abierto. Sin ocultar nada. <em>El mismo final.</em>'),
+    ('The proof is in the <em>results.</em>', 'La prueba está en los <em>resultados.</em>'),
     ('Weeks of preparation. Four days on site. <em>Zero penalty.</em>', 'Semanas de preparación. Cuatro días en sitio. <em>Cero multas.</em>'),
     ('A file that <em>ends</em> the conversation.', 'Un expediente que <em>cierra</em> la conversación.'),
     ('These are a few of them. <em>There are more.</em> The rest stay unnamed, because discretion is part of what was delivered.',
