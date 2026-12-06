@@ -36,8 +36,8 @@ ATTRS = [
     ('alt="Ms. MK Files. The woman behind the files. Maureen K. Poole."',
      'alt="Ms. MK Files. La mujer detrás de los expedientes. Maureen K. Poole."'),
     # language switcher: English page links to Spanish, Spanish page links back
-    ('<a class="lang-top" href="es/" lang="es" hreflang="es"><span class="full">Español</span><span class="abbr" aria-hidden="true">ES</span></a>',
-     '<a class="lang-top" href="../" lang="en" hreflang="en"><span class="full">English</span><span class="abbr" aria-hidden="true">EN</span></a>'),
+    ('<a class="lang-top" href="es/" lang="es" hreflang="es"><span class="full">Español</span><span class="abbr" hidden aria-hidden="true">ES</span></a>',
+     '<a class="lang-top" href="../" lang="en" hreflang="en"><span class="full">English</span><span class="abbr" hidden aria-hidden="true">EN</span></a>'),
     ('<a class="lang" href="es/" lang="es" hreflang="es">Español</a>',
      '<a class="lang" href="../" lang="en" hreflang="en">English</a>'),
 ]
