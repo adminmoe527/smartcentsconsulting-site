@@ -269,6 +269,14 @@ footer{background:linear-gradient(#1A1A1A,#0F0F0F);color:#A9A9A9;padding:64px 0 
 footer .grid{display:grid;grid-template-columns:1.3fr .9fr 1.1fr .8fr;gap:48px;padding-bottom:40px;border-bottom:1px solid #2C2C2C}
 footer .brand b{color:#fff}
 footer .brand span{color:#8C8C8C}
+.top .brand.stacked{display:inline-block;text-align:center;padding:10px 0}
+.top .brand.stacked b{padding-bottom:7px;border-bottom:1.5px solid var(--red);white-space:nowrap}
+.top .brand.stacked .lock{display:flex;justify-content:center;align-items:baseline;gap:9px;margin-top:7px;font-family:var(--serif);font-weight:600;color:var(--ink);line-height:1;white-space:nowrap}
+.top .brand.stacked .lock em{font-style:normal;color:var(--red)}
+.top .brand.stacked .bd{font-size:14px}
+.top .brand.stacked .dot{font-size:13px;color:var(--red)}
+.top .brand.stacked .ms{font-size:11px;letter-spacing:.03em}
+.top .brand.stacked .ms em{font-size:16.5px}
 footer .brand.stacked{display:inline-block;text-align:center}
 footer .brand.stacked b{font-size:30px;padding-bottom:12px;border-bottom:2px solid var(--red);white-space:nowrap}
 footer .brand.stacked .lock{display:flex;justify-content:center;align-items:baseline;gap:14px;margin-top:14px;font-family:var(--serif);font-weight:600;color:#fff;line-height:1;white-space:nowrap}
