@@ -263,6 +263,14 @@ footer{background:linear-gradient(#1A1A1A,#0F0F0F);color:#A9A9A9;padding:64px 0 
 footer .grid{display:grid;grid-template-columns:1.3fr .9fr 1.1fr .8fr;gap:48px;padding-bottom:40px;border-bottom:1px solid #2C2C2C}
 footer .brand b{color:#fff}
 footer .brand span{color:#8C8C8C}
+footer .brand.stacked{display:inline-block;text-align:center}
+footer .brand.stacked b{font-size:30px;padding-bottom:12px;border-bottom:2px solid var(--red);white-space:nowrap}
+footer .brand.stacked .lock{display:flex;justify-content:center;align-items:baseline;gap:14px;margin-top:14px;font-family:var(--serif);font-weight:600;color:#fff;line-height:1;white-space:nowrap}
+footer .brand.stacked .lock em{font-style:normal;color:var(--red)}
+footer .brand.stacked .bd{font-size:19px}
+footer .brand.stacked .dot{font-size:17px;color:var(--red)}
+footer .brand.stacked .ms{font-size:15px;letter-spacing:.02em}
+footer .brand.stacked .ms em{font-size:23px}
 footer h4{font:600 11px var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--red-3);margin:0 0 14px}
 footer ul{list-style:none;margin:0;padding:0}
 footer li{margin-bottom:8px}
