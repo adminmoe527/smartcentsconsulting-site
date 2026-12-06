@@ -325,7 +325,6 @@ TEXT = {
     'Leave this empty': 'Deje esto vacío',
     'Send message': 'Enviar mensaje',
     'Do not include Social Security numbers or other sensitive records in this form.': 'No incluya números de Seguro Social ni otros datos sensibles en este formulario.',
-    'Office': 'Oficina',
     'Email': 'Correo electrónico',
     'Remote consulting. On site only when needed.': 'Consultoría remota. Presencial solo cuando hace falta.',
     'Hours': 'Horario',

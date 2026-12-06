@@ -13,14 +13,14 @@
     required: "Se requieren el nombre, un correo electrónico válido y un mensaje.",
     sending: "Enviando…",
     ok: "Recibido. Le responderemos directamente.",
-    fail: function (to) { return "No se pudo enviar. Llame al 732.936.6277 o escriba a " + to + "."; },
+    fail: function (to) { return "No se pudo enviar. Escriba a " + to + "."; },
     mail: "Su programa de correo debería abrirse con este mensaje ya escrito. Presione enviar allí para entregarlo."
   } : {
     file: "File", locale: "en-US",
     required: "Name, a valid email, and a message are required.",
     sending: "Sending…",
     ok: "Received. You will hear from us directly.",
-    fail: function (to) { return "That did not go through. Call 732.936.6277 or email " + to + "."; },
+    fail: function (to) { return "That did not go through. Email " + to + "."; },
     mail: "Your email program should open with this message filled in. Press send there to deliver it."
   };
 
