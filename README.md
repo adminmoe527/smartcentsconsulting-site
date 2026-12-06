@@ -15,6 +15,7 @@ No build step, no framework, no third-party requests. Fonts are self-hosted.
 | `assets/fonts/` | Cormorant Garamond and Inter (SIL Open Font License) |
 | `data/mk-files.json` | MK Files feed and social channel links |
 | `404.html` | Sends old or mistyped addresses to the home page |
+| `sitemap.xml`, `robots.txt` | Tell search engines which pages exist (update `lastmod` in the sitemap after content changes) |
 | `CNAME` | Custom domain for GitHub Pages |
 | `.github/workflows/pages.yml` | Deploys to GitHub Pages on every push to `main` |
 
