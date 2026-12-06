@@ -303,6 +303,9 @@ TEXT = {
     'Why only a limited number of engagements?': '¿Por qué solo un número limitado de contrataciones?',
     'Because the work is done by the principal, not delegated, and because not every engagement is one we will take. We look for alignment on ethics before alignment on scope. We do not accept engagements designed to exploit the law or the people working under it. That line is non-negotiable.':
         'Porque el trabajo lo hace la directora, sin delegarlo, y porque no aceptamos cualquier contratación. Buscamos coincidir en ética antes que en alcance. No aceptamos contrataciones diseñadas para aprovecharse de la ley o de las personas que trabajan bajo ella. Ese límite no es negociable.',
+    'Who we take on': 'A quién aceptamos',
+    'Not every engagement is one we will take. We look for alignment on ethics before alignment on scope. We do not accept engagements designed to exploit the law or the people working under it. That line is non-negotiable.':
+        'No aceptamos cualquier contratación. Buscamos coincidir en ética antes que en alcance. No aceptamos contrataciones diseñadas para aprovecharse de la ley o de las personas que trabajan bajo ella. Ese límite no es negociable.',
     'Is this legal advice?': '¿Es esto asesoría legal?',
     'No. Smart Cents Solutions is not a law firm and does not give legal advice or represent anyone before a court. We handle records, systems, and operations, and we work alongside your attorney. Where privilege matters, we are engaged through counsel.':
         'No. Smart Cents Solutions no es un bufete de abogados y no da asesoría legal ni representa a nadie ante un tribunal. Nos encargamos de registros, sistemas y operaciones, y trabajamos junto a su abogado. Cuando el privilegio abogado-cliente importa, nos contrata el abogado.',

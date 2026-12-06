@@ -184,6 +184,9 @@ section{padding:104px 0}
 .val h3{font-style:italic;font-size:36px}
 .val h3::after{content:"";display:block;width:44px;border-top:2px solid var(--red);margin:16px 0 18px}
 .val p{font-size:15.5px;color:var(--mid);margin:0}
+.select{margin-top:64px;padding-top:36px;border-top:1px solid var(--line);display:grid;grid-template-columns:1fr 2.2fr;gap:56px;align-items:start}
+.select h3{font-style:italic;font-size:36px}
+.select p{margin:0;font-family:var(--serif);font-size:24px;line-height:1.4;color:var(--ink);max-width:32em}
 
 /* MK Files — the one dark band; mirrors the campaign art (black, red stripe) */
 .mk{background:var(--black);color:#EDEDED;position:relative;overflow:hidden}
@@ -309,6 +312,8 @@ footer .legal p{max-width:72em}
   section{padding:72px 0}
   .hero{padding:64px 0}
   .steps,.vals,.built{grid-template-columns:1fr}
+  .select{grid-template-columns:1fr;gap:16px;margin-top:48px}
+  .select p{font-size:21px}
   .when li{grid-template-columns:44px 1fr}
   .when li p{font-size:22px}
   .facts li{grid-template-columns:1fr;gap:2px}
